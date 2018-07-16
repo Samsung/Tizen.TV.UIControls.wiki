@@ -7,6 +7,8 @@ We are very excited to announce that the new extension project of Xamarin Forms 
 ## Overview
 Since we have been able to develop a Xamarin Forms application on Tizen TV, we could see the necessity of having more UI controls that are suitable for TV applications. The `Tizen.TV.UI.Controls-beta` is now here to meet the needs. It starts with a few features that are very helpful for an application containing media contents. It also embeds Tizen platform specific APIs([TizenFX](https://developer.tizen.org/development/api-reference/.net-application)) which allows you to access platform-specific features not covered by the generic .NET and Xamarin.Forms features.
 
+> Getting started guide is [here](https://github.com/Samsung/Tizen.TV.UIControls) to help you with installing the package and initializing on your application.
+
 ## Features
 ### MediaPlayer
 
@@ -169,3 +171,6 @@ public class TestRemoteControl : ContentPage
 ```
  <img src="https://user-images.githubusercontent.com/1029155/42200638-489afd3c-7ecf-11e8-981d-8f27169ee8c0.gif" width="500">
 
+
+## Start exproring today!
+Check out [API Reference](https://samsung.github.io/Tizen.TV.UIControls/api/index.html) and more [guides](https://samsung.github.io/Tizen.TV.UIControls/guides/Overview.html), and start exproring with the [sample application](https://github.com/Samsung/Tizen.TV.UIControls/tree/master/sample).
