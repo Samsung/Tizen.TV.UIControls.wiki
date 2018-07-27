@@ -72,6 +72,7 @@ After the reboot, open the "Apps" panel and check out the "Developer Mode" is ma
       ![image](https://user-images.githubusercontent.com/14328614/43304156-f1547520-91ad-11e8-91ab-0ef6fc0ee434.png)
 
 When the TV is successfully connected, you can see the TV is connected as a device on the Visual Studio toolbar.
+
 ![image](https://user-images.githubusercontent.com/14328614/43308780-93f97226-91bd-11e8-9925-ca750b8191c0.png)
 
 Now you are ready to launch your applications on the TV. What a moment!
