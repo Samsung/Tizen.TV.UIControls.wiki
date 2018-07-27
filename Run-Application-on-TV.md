@@ -1,32 +1,49 @@
 
-If you are a Xamarin Forms developer, now it is the time to run your applications on TV!
+To Xamarin Forms developers, we are very excited to share how to run Xamarin Forms applications on the actual TV devices.
+The Xamarin Forms applications running on the TV will help Xamrin Forms to extend its influence to the people.
+Try out and feel the remarkable moment to run your applications on the TV!
 
+If you have a Tizen project already added on your application, you are ready to go.
+Or the [generous blog](https://blog.xamarin.com/add-tizen-projects-xamarin-forms-apps/) is right here to help you to add the Tizen project.
 
-> If you are new to develop Tizen .NET applications, strat with [installing Visual Studio Tools for Tizen](https://developer.tizen.org/development/visual-studio-tools-tizen/installing-visual-studio-tools-tizen).
+> If you are totally new to develop Tizen .NET applications, strat with [installing Visual Studio Tools for Tizen](https://developer.tizen.org/development/visual-studio-tools-tizen/installing-visual-studio-tools-tizen).
 
+<br/>
 
 ### Development Environment
-On Tizen Package Manager -> Extension SDK -> Install "TV Extensions-4.0" and "Samsung Certificate Extension"
+If you have Visual Studio Tools for Tizen installed, you are almost done for the development environment.
+Check out 2 more extensions on Tizen Package Manager ( Tools > Tizen > Tizen Package Manager)
+- Samsung TV Extension
+- Samsung Certificate Extension
 
-> (2018 models of Smart TV)[https://developer.samsung.com/tv/develop/specifications/tv-model-groups] which use Tizen 4.0 as a platform are supposed to support Tizen .NET application.
+You can find the extensions on "Extension SDK" tab, and install those if they are not.
+
+![image](https://user-images.githubusercontent.com/14328614/43304373-d6b7a6c8-91ae-11e8-9ace-b7c340ecf078.png)
+
+
+> [2018 models of Smart TV](https://developer.samsung.com/tv/develop/specifications/tv-model-groups) which use Tizen 4.0 as a platform are supposed to support Tizen .NET application.
+<br/>
 
 ### Connect SDK to TV
 You can connect your SDK to a TV device as a remote device.
 Before you connect to the TV, make sure
 - your computer and the TV are on the same network.
-- you prepare a certificate profile
+- you prepare a certificate profile.
+
+<br/>
 
 1. Enable Developer Mode on your TV device
-    1.  Open the "Smart Hub"
-    2.  Select the "Apps" panel
+    1.  Open the "Smart Hub".
+    2.  Select the "Apps" panel.
 
         ![image](https://user-images.githubusercontent.com/14328614/43303542-26bb9ae8-91ab-11e8-93bc-105352520b61.png)
-    3. In the "Apps" panel, enter "12345" using the remote control or the on-screen number keypad
-       You wil then see the secret popup appers :open_mouth: 
+
+    3. In the "Apps" panel, enter "12345" using the remote control or the on-screen number keypad.
+       You wil then see the secret popup appers. :open_mouth:
 
        ![image](https://user-images.githubusercontent.com/14328614/43303584-545398e8-91ab-11e8-82ef-d1578593d174.png)
     4. Switch "Developer mode" to "On"
-    5. Enter the host PC IP which you want to connect to the TV to, and click "OK"
+    5. Enter the host PC IP which you want to connect to the TV, and click "OK"
     6. Reboot the TV
 
        ![image](https://user-images.githubusercontent.com/14328614/43303645-9ef2edf4-91ab-11e8-833c-8c043c7abb98.png)
@@ -34,6 +51,8 @@ Before you connect to the TV, make sure
 After the reboot, open the "Apps" panel and check out the "Developer Mode" is marked at the top of the screen.
 
 ![image](https://user-images.githubusercontent.com/14328614/43303729-131adba6-91ac-11e8-9a10-6761b94b8cc5.png)
+
+<br/>
 
 2. Connect the TV to SDK
     1. On your Visual Studio, go to "Tools > Tizen > Tizen Device Manager"
@@ -51,5 +70,8 @@ After the reboot, open the "Apps" panel and check out the "Developer Mode" is ma
     4. Back to the Device Manager window, select the TV from the list, and switch "Connection" to "On"
 
       ![image](https://user-images.githubusercontent.com/14328614/43304156-f1547520-91ad-11e8-91ab-0ef6fc0ee434.png)
+
+When the TV is successfully connected, you can see the TV is connected as a device on the Visual Studio toolbar.
+![image](https://user-images.githubusercontent.com/14328614/43308780-93f97226-91bd-11e8-9925-ca750b8191c0.png)
 
 Now you are ready to launch your applications on the TV. What a moment!
