@@ -11,12 +11,12 @@ Or the [generous blog](https://blog.xamarin.com/add-tizen-projects-xamarin-forms
 <br/>
 
 ## Development Environment
+### Windows
+If you have `Visual Studio Tools for Tizen` installed, you are almost done for the development environment.
+If you are not, [install the extension](https://developer.tizen.org/development/visual-studio-tools-tizen/installing-visual-studio-tools-tizen) first. Installing Tizen SDK automatically follows after.
 ### Mac
 No extension tool for Visual Studio for Mac is provided. You should download and install `Tizen SDK` on [here](https://developer.tizen.org/development/tizen-studio/download).
 
-### Windows
-If you have `Visual Studio Tools for Tizen` installed, you are almost done for the development environment.
-Iy you are not, [install the extension](https://developer.tizen.org/development/visual-studio-tools-tizen/installing-visual-studio-tools-tizen) first. Installing Tizen SDK automatically follows after.
 
 ---
 
