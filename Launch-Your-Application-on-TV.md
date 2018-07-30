@@ -105,4 +105,4 @@ MacBook:~ jay$ sdb shell 0 execute org.tizen.example.Hello.Tizen
 
 ## Start Now
 The most tricky part will be to find a TV around you or maybe to get a new one, but you will find it worth to try launching your applications on the TV. If you are a Xamarin Forms developer, you are also a TV application developer from now. <br/>
-Next time I will come up with [Publishing Your TV Application](https://github.com/Samsung/Tizen.TV.UIControls/wiki/Release-Your-TV-Application).
+Next time I will come up with [Publishing Your TV Application](https://github.com/Samsung/Tizen.TV.UIControls/wiki/Publishing-Your-TV-Application).
