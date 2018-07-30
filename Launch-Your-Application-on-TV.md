@@ -98,8 +98,8 @@ You can use Terminal to install and launch the application, because no Tizen ext
 After building the Tizen project, go to Terminal, move to the output folder and execute the commands like following.
 
 ```
-myTerminal $ sdb install org.tizen.example.Hello.Tizen-1.0.0.tpk
-myTerminal $ sdb shell 0 execute org.tizen.example.Hello.Tizen
+MacBook:~ jay$ sdb install org.tizen.example.Hello.Tizen-1.0.0.tpk
+MacBook:~ jay$ sdb shell 0 execute org.tizen.example.Hello.Tizen
 ```
 > `sdb` tool is located where Tizen Studio is installed, for example `~/tizen-studio/tools/`.
 
