@@ -1,10 +1,11 @@
-
-To Xamarin Forms developers, we are very excited to share how to run Xamarin Forms applications on the actual TV devices.
-Running Xamarin Forms applications on the TV product will help Xamrin Forms to extend its influence to the world. <br/>
-Try out and feel the remarkable moment to run your applications on the TV!
+To .NET and Xamarin.Forms developers, we are very excited to share how to run Xamarin.Forms applications on the actual Samsung Smart TV 2018 models.
+Running Xamarin.Forms applications on the TV product will help Xamrin.Forms to extend its influence to the world. <br/>
+Try out and feel the remarkable moment to run your applications on the Samsung Smart TV!
 
 If you have a Tizen project already added on your application, you are ready to go.
 Or the [generous blog](https://blog.xamarin.com/add-tizen-projects-xamarin-forms-apps/) is right here to help you with adding the Tizen project.
+
+> **:warning: .NET app is only supported on Samsung Smart TV 2018 or later models which use Tizen 4.0 as a platform. <br/> See [here](https://developer.samsung.com/tv/develop/specifications/tv-model-groups) for a detailed support model.**
 
 > If you are totally new to develop a Tizen .NET application, start by browsing the [Tizen development guides](https://developer.tizen.org/development/guides/.net-application) and installing [Visual Studio Tools for Tizen](https://developer.tizen.org/development/visual-studio-tools-tizen/installing-visual-studio-tools-tizen).
 
@@ -29,8 +30,6 @@ You can find the extensions on "Extension SDK" tab, and install those if they ar
 
 ![image](https://user-images.githubusercontent.com/14328614/43304373-d6b7a6c8-91ae-11e8-9ace-b7c340ecf078.png)
 
-
-> [2018 models of Smart TV](https://developer.samsung.com/tv/develop/specifications/tv-model-groups) which use Tizen 4.0 as a platform are supposed to support Tizen .NET application.
 <br/>
 
 ## Connect SDK to TV
@@ -104,5 +103,5 @@ MacBook:~ jay$ sdb shell 0 execute org.tizen.example.Hello.Tizen
 > `sdb` tool is located where Tizen Studio is installed, for example `~/tizen-studio/tools/`.
 
 ## Start Now
-The most tricky part will be to find a TV around you or maybe to get a new one, but you will find it worth to try launching your applications on the TV. If you are a Xamarin Forms developer, you are also a TV application developer from now. <br/>
+The most tricky part will be to find a TV around you or maybe to get a new one, but you will find it worth to try launching your applications on the TV. If you are a Xamarin.Forms developer, you are also a TV application developer from now. <br/>
 Next time I will come up with [Publishing Your TV Application](https://github.com/Samsung/Tizen.TV.UIControls/wiki/Publishing-Your-TV-Application).
