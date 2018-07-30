@@ -1,6 +1,6 @@
 
 To Xamarin Forms developers, we are very excited to share how to run Xamarin Forms applications on the actual TV devices.
-Running Xamarin Forms applications on the TV product will help Xamrin Forms to extend its influence to the world.
+Running Xamarin Forms applications on the TV product will help Xamrin Forms to extend its influence to the world. <br/>
 Try out and feel the remarkable moment to run your applications on the TV!
 
 If you have a Tizen project already added on your application, you are ready to go.
