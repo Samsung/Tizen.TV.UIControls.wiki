@@ -92,16 +92,20 @@ Now you are ready to launch your applications on the TV. What a moment!
 ### Visual Studio (Windows)
 On window, you have everything prepared by connecting the TV as a device. You can launch your application right throgh the Visual Studio. I normally use the shorcut, `Ctrl + F5`, to quickly start the application.
 
+> Debug mode will be available in the future
+
 ### Visual Studio for Mac
 You can use Terminal to install and launch the application, because no Tizen extension tool is provided for Visual Studio for Mac.
 After building the Tizen project, go to Terminal, move to the output folder and execute the commands like following.
 
-```
+```sh
 MacBook:~ jay$ sdb install org.tizen.example.Hello.Tizen-1.0.0.tpk
-MacBook:~ jay$ sdb shell 0 execute org.tizen.example.Hello.Tizen
+MacBook:~ jay$ sdb shell 0 execute <APP_ID>
 ```
 > `sdb` tool is located where Tizen Studio is installed, for example `~/tizen-studio/tools/`.
 
+> You can check the `<APP_ID>` in the `tizen-manifest.xml` file.
+
 ## Start Now
-The most tricky part will be to find a TV around you or maybe to get a new one, but you will find it worth to try launching your applications on the TV. If you are a Xamarin.Forms developer, you are also a TV application developer from now. <br/>
+The most tricky part will be to find a TV around you or maybe to get a new one, but you will find it worth to try launching your .NET applications on the Samsung Smart TV. If you are a Xamarin.Forms developer, you are also a TV application developer from now. <br/>
 Next time I will come up with [Publishing Your TV Application](https://github.com/Samsung/Tizen.TV.UIControls/wiki/Publishing-Your-TV-Application).
