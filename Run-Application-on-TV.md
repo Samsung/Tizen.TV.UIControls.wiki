@@ -1,6 +1,6 @@
 
 To Xamarin Forms developers, we are very excited to share how to run Xamarin Forms applications on the actual TV devices.
-The Xamarin Forms applications running on the TV will help Xamrin Forms to extend its influence to the people.
+Running Xamarin Forms applications on the TV product will help Xamrin Forms to extend its influence to the world.
 Try out and feel the remarkable moment to run your applications on the TV!
 
 If you have a Tizen project already added on your application, you are ready to go.
@@ -10,9 +10,18 @@ Or the [generous blog](https://blog.xamarin.com/add-tizen-projects-xamarin-forms
 
 <br/>
 
-### Development Environment
-If you have Visual Studio Tools for Tizen installed, you are almost done for the development environment.
-Check out 2 more extensions on Tizen Package Manager ( Tools > Tizen > Tizen Package Manager)
+## Development Environment
+### Mac
+No extension tool for Visual Studio for Mac is provided. You should download and install `Tizen SDK` on [here](https://developer.tizen.org/development/tizen-studio/download).
+
+### Windows
+If you have `Visual Studio Tools for Tizen` installed, you are almost done for the development environment.
+Iy you are not, [install the extension](https://developer.tizen.org/development/visual-studio-tools-tizen/installing-visual-studio-tools-tizen) first. Installing Tizen SDK automatically follows after.
+
+---
+
+Now, check out 2 more extensions on `Tizen Package Manager` (Tools > Tizen > Tizen Package Manager)
+> For Mac users, launch the `package-manager` on Mac.
 - Samsung TV Extension
 - Samsung Certificate Extension
 
@@ -24,7 +33,7 @@ You can find the extensions on "Extension SDK" tab, and install those if they ar
 > [2018 models of Smart TV](https://developer.samsung.com/tv/develop/specifications/tv-model-groups) which use Tizen 4.0 as a platform are supposed to support Tizen .NET application.
 <br/>
 
-### Connect SDK to TV
+## Connect SDK to TV
 You can connect your SDK to a TV device as a remote device.
 Before you connect to the TV, make sure
 - your computer and the TV are on the same network.
@@ -56,6 +65,7 @@ After the reboot, open the "Apps" panel and check out the "Developer Mode" is ma
 
 2. Connect the TV to SDK
     1. On your Visual Studio, go to "Tools > Tizen > Tizen Device Manager"
+       > For Mac users, launch `device-manager` on Mac.
 
        ![image](https://user-images.githubusercontent.com/14328614/43303880-bd984c1c-91ac-11e8-8e3c-ff3312d58f27.png)
 
@@ -76,3 +86,19 @@ When the TV is successfully connected, you can see the TV is connected as a devi
 ![image](https://user-images.githubusercontent.com/14328614/43308780-93f97226-91bd-11e8-9925-ca750b8191c0.png)
 
 Now you are ready to launch your applications on the TV. What a moment!
+
+<br />
+
+## Launch Application
+### On Visual Studio (Windows)
+On window, you have everything prepared by connecting the TV as a device. You can launch your application right throgh the Visual Studio. I normally press `Ctrl + F5` to quickly start the application.
+
+### On Visual Studio for Mac
+You can use Terminal to install and launch the applications, because no Tizen extension tool is provided for Visual Studio for Mac.
+After building the Tizen project, go to Terminal and execute the following commands.
+
+```
+myTerminal $ sdb install org.tizen.example.Hello.Tizen-1.0.0.tpk
+myTerminal $ sdb shell 0 execute org.tizen.example.Hello.Tizen
+```
+> `sdb` tool is located where Tizen Studio is installed, for example `~/tizen-studio/tools/`.
