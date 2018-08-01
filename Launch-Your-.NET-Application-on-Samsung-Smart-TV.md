@@ -108,7 +108,7 @@ MacBook:~ jay$ sdb shell 0 execute <APP_ID>
 
 ---
 
-The application you installed on the TV will be automatically removed when the TV is turned off and begins with cold boot.
+The application you installed on the TV will be automatically removed when the TV is turned off and on with cold boot.
 
 
 ## Start Now
