@@ -106,6 +106,11 @@ MacBook:~ jay$ sdb shell 0 execute <APP_ID>
 
 > You can check the `<APP_ID>` in the `tizen-manifest.xml` file.
 
+---
+
+The application you installed on the TV will be automatically removed when the TV is turned off and begins with cold boot.
+
+
 ## Start Now
 The most tricky part will be to find a TV around you or maybe to get a new one, but you will find it worth to try launching your .NET applications on the Samsung Smart TV. If you are a Xamarin.Forms developer, you are also a TV application developer from now. <br/>
 Next time I will come up with [Publishing Your TV Application](https://github.com/Samsung/Tizen.TV.UIControls/wiki/Publishing-Your-TV-Application).
