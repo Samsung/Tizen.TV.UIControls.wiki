@@ -113,4 +113,4 @@ The application you installed on the TV will be automatically removed when the T
 
 ## Start Now
 The most tricky part will be to find a TV around you or maybe to get a new one, but you will find it worth to try launching your .NET applications on the Samsung Smart TV. If you are a Xamarin.Forms developer, you are also a TV application developer from now. <br/>
-Next time I will come up with [Publishing Your TV Application](https://github.com/Samsung/Tizen.TV.UIControls/wiki/Publishing-Your-TV-Application).
+Next time I will come up with [Publishing Your TV Application](https://github.com/Samsung/Tizen.TV.UIControls/wiki/Publish-Your-.NET-Application-on-Samsung-Smart-TV).
