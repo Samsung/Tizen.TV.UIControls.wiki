@@ -4,4 +4,6 @@ Publishing your application will be the most rewarding moment of developing the 
 
 ## Create Certificate
 
-## Release Now
+## Register Application
+
+## Publish Now
