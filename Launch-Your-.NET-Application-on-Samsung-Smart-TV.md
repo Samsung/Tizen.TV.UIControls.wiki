@@ -1,5 +1,5 @@
 To .NET and Xamarin.Forms developers, we are very excited to share how to run Xamarin.Forms applications on the actual Samsung Smart TV 2018 models.
-Running Xamarin.Forms applications on the TV product will help Xamrin.Forms to extend its influence to the world. <br/>
+Running Xamarin.Forms applications on the TV product will help Xamarin.Forms to extend its influence to the world. <br/>
 Try out and feel the remarkable moment to run your applications on the Samsung Smart TV!
 
 If you have a Tizen project already added on your application, you are ready to go.
@@ -47,7 +47,7 @@ Before you connect to the TV, make sure
         ![image](https://user-images.githubusercontent.com/14328614/43303542-26bb9ae8-91ab-11e8-93bc-105352520b61.png)
 
     3. In the "Apps" panel, enter "12345" using the remote control or the on-screen number keypad.
-       You wil then see the secret popup appers. :open_mouth:
+       You will then see the secret popup appears. :open_mouth:
 
        ![image](https://user-images.githubusercontent.com/14328614/43303584-545398e8-91ab-11e8-82ef-d1578593d174.png)
     4. Switch "Developer mode" to "On".
@@ -90,7 +90,7 @@ Now you are ready to launch your applications on the TV. What a moment!
 
 ## Launch Application
 ### Visual Studio (Windows)
-On window, you have everything prepared by connecting the TV as a device. You can launch your application right throgh the Visual Studio. I normally use the shorcut, `Ctrl + F5`, to quickly start the application.
+On window, you have everything prepared by connecting the TV as a device. You can launch your application right through the Visual Studio. I normally use the shortcut, `Ctrl + F5`, to quickly start the application.
 
 > Debug mode will be available in the future
 
