@@ -15,14 +15,14 @@ On the main page of seller office, you can easily find `.NET App Registration`.
 - Start with clicking `App Registration`.
 - Enter the application name which is used for management.
 - Go through the following 4 steps of registration. <br/>
-  It is basically filling up the forms, but here are some tips that may be tricky to fill out. <br/>
+  It is basically filling up the forms, but here are tips for some items that may be tricky to fill out. <br/>
 
   ### Basic Information
   ![image](https://user-images.githubusercontent.com/14328614/44501291-a6af2900-a6c7-11e8-9e28-f833cb14182a.png)
 
-  Define the basic information here, such as application, country, and seller information.
-  - `Country` will be `United States of America` as default, if you are a public seller.
-  - `App Title` under `Language` should be the same with the `label` which is written on `tizen-manifest.xml`<br/>
+  Define the basic information here about application, country, and seller.
+  - `Country` would be `United States of America` as default, if you are a public seller.
+  - `App Title` under `Language` should be the same with the `label` which is written on `tizen-manifest.xml`.<br/>
     Otherwise the next Pre-Test step will fail.<br/>
     ![image](https://user-images.githubusercontent.com/14328614/44458053-f3e7b800-a63f-11e8-85a7-ec124183d374.png)
   - Icon images and screenshots are required.
@@ -35,17 +35,24 @@ On the main page of seller office, you can easily find `.NET App Registration`.
 
 
   If you face the "Fail Error" at `2.Pre-Test` step, scroll down and see the error message at `Pre Test Result Details`.<br/>
-  About the screen size error, `The Screen Size tizen-manifest.xml (or config.xml) is not specified in the file. Screen Size, then specify the IDE, please upload it again.`, go to tizen-manifest.xml and add the screen size feature like below.
+  About the screen size error which shows the below message, go to tizen-manifest.xml and add the screen size feature like below image.
+  > The Screen Size tizen-manifest.xml (or config.xml) is not specified in the file. Screen Size, then specify the IDE, please upload it again. <br/>
+
   ![image](https://user-images.githubusercontent.com/14328614/44458394-0adada00-a641-11e8-83b4-fbb415dfa4b1.png)
 
   ### Test Information
   ![image](https://user-images.githubusercontent.com/14328614/44501506-6ac89380-a6c8-11e8-8231-e6aca95a5f93.png)
+
   This step is where you input information necessary for certification and verification. <br/>
+  Providing an `App Description File` is the toughest job in the whole process in my opinion. The template file is provided so that you can download and fill out the information. The template file includes the UI structure, usage scenario, and etc. <br/>
   
 
   ### Preview & Submit
   ![image](https://user-images.githubusercontent.com/14328614/44501554-af542f00-a6c8-11e8-85c5-160d4bd03aa4.png)
 
-  Preview the application registration information. When you are ready to submit the application, click “Submit”.
+  Preview the application registration information.<br/>
+  When you are ready to submit the application, click “Submit”.
+
+  <br/>Visit [here](https://developer.samsung.com/tv/distribute/seller-office/applications/application-registration) to see the detail guide for application registration process.
 
 ## Publish Now
