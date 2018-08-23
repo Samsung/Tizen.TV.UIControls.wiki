@@ -17,7 +17,7 @@ On the main page of seller office, you can easily find `.NET App Registration`.
 - Go through the following 4 steps of registration. <br/>
   It is basically filling up the forms, but here are tips for some items that may be tricky to fill out. <br/>
 
-  ### Basic Information
+  ### 1) Basic Information
   ![image](https://user-images.githubusercontent.com/14328614/44501291-a6af2900-a6c7-11e8-9e28-f833cb14182a.png)
 
   Define the basic information here about application, country, and seller.
@@ -27,7 +27,7 @@ On the main page of seller office, you can easily find `.NET App Registration`.
     ![image](https://user-images.githubusercontent.com/14328614/44458053-f3e7b800-a63f-11e8-85a7-ec124183d374.png)
   - Icon images and screenshots are required.
 
-  ### App Upload
+  ### 2) App Upload
   ![image](https://user-images.githubusercontent.com/14328614/44501323-c5152480-a6c7-11e8-9529-8ac7472b8fbf.png)
 
   Upload the application package and complete the Pre-Test. <br/>
@@ -40,14 +40,14 @@ On the main page of seller office, you can easily find `.NET App Registration`.
 
   ![image](https://user-images.githubusercontent.com/14328614/44458394-0adada00-a641-11e8-83b4-fbb415dfa4b1.png)
 
-  ### Test Information
+  ### 3) Test Information
   ![image](https://user-images.githubusercontent.com/14328614/44501506-6ac89380-a6c8-11e8-8231-e6aca95a5f93.png)
 
   This step is where you input information necessary for certification and verification. <br/>
   Providing an `App Description File` is the toughest job in the whole process in my opinion. The template file is provided so that you can download and fill out the information. The template file includes the UI structure, usage scenario, and etc. <br/>
   
 
-  ### Preview & Submit
+  ### 4) Preview & Submit
   ![image](https://user-images.githubusercontent.com/14328614/44501554-af542f00-a6c8-11e8-85c5-160d4bd03aa4.png)
 
   Preview the application registration information.<br/>
